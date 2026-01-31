@@ -4,6 +4,7 @@ const app = express();
 
 app.use(express.json());
 
+
 const studentRoutes = require('./router/router');
 app.use('/student', studentRoutes);
 
